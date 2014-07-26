@@ -21,13 +21,13 @@ endif
 # Compile Linux Kernel
 #----------------------------------------------------------------------
 ifeq ($(KERNEL_DEFCONFIG),)
-    KERNEL_DEFCONFIG := msm8226_defconfig
+    KERNEL_DEFCONFIG := apq8026-lw_defconfig
 endif
 
 include kernel/AndroidKernel.mk
 
 ifeq ($(INSTALLED_KERNEL_TARGET),)
-	INSTALLED_KERNEL_TARGET := out/target/product/msm8226/kernel
+	INSTALLED_KERNEL_TARGET := out/target/product/apq8026_lw/kernel
 endif
 
 $(INSTALLED_KERNEL_TARGET): $(TARGET_PREBUILT_KERNEL) | $(ACP)

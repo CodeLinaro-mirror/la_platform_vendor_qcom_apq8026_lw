@@ -15,7 +15,7 @@ TARGET_USES_AOSP := false
 TARGET_COMPILE_WITH_MSM_KERNEL := true
 TARGET_HAS_QC_KERNEL_SOURCE := true
 
--include $(QCPATH)/common/msm8226/BoardConfigVendor.mk
+-include $(QCPATH)/common/apq8026_lw/BoardConfigVendor.mk
 
 #TODO: Fix-me: Setting TARGET_HAVE_HDMI_OUT to false
 # to get rid of compilation error.
@@ -69,7 +69,7 @@ BOARD_PERSISTIMAGE_FILE_SYSTEM_TYPE := ext4
 
 BOARD_KERNEL_CMDLINE := console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37
 
-BOARD_EGL_CFG := device/qcom/$(TARGET_BOARD_PLATFORM)/egl.cfg
+BOARD_EGL_CFG := device/qcom/$(TARGET_PRODUCT)/egl.cfg
 
 BOARD_BOOTIMAGE_PARTITION_SIZE := 0x01000000
 BOARD_RECOVERYIMAGE_PARTITION_SIZE := 0x01000000
@@ -98,7 +98,7 @@ TARGET_RECOVERY_UPDATER_LIBS := librecovery_updater_msm
 
 TARGET_USES_DISPLAY_POSTPROC := false
 
-#Add support for firmare upgrade on 8226
+#Add support for firmare upgrade on 8026
 HAVE_SYNAPTICS_I2C_RMI4_FW_UPGRADE := true
 
 # Board specific SELinux policy variable definitions
