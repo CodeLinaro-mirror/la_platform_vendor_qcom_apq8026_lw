@@ -1,15 +1,15 @@
 TARGET_USES_QCOM_BSP := false
 TARGET_USES_QCA_NFC := true
 
-DEVICE_PACKAGE_OVERLAYS := device/qcom/msm8226/overlay
+DEVICE_PACKAGE_OVERLAYS := device/qcom/apq8026_lw/overlay
 
 #TARGET_DISABLE_DASH := true
 #TARGET_DISABLE_OMX_SECURE_TEST_APP := true
 
 # media_profiles and media_codecs xmls for 8226
 ifeq ($(TARGET_ENABLE_QC_AV_ENHANCEMENTS), true)
-PRODUCT_COPY_FILES += device/qcom/msm8226/media/media_profiles_8226.xml:system/etc/media_profiles.xml \
-                      device/qcom/msm8226/media/media_codecs_8226.xml:system/etc/media_codecs.xml
+PRODUCT_COPY_FILES += device/qcom/apq8026_lw/media/media_profiles_8226.xml:system/etc/media_profiles.xml \
+                      device/qcom/apq8026_lw/media/media_codecs_8226.xml:system/etc/media_codecs.xml
 endif
 
 $(call inherit-product, device/qcom/common/common.mk)
@@ -18,18 +18,18 @@ $(call inherit-product, device/google/clockwork/build/clockwork_google.mk)
 # include clockwork-services, if present (for full-source PDK builds)
 $(call inherit-product-if-exists,vendor/google_clockwork/products/clockwork_services.mk)
 
-PRODUCT_NAME := msm8226
-PRODUCT_DEVICE := msm8226
+PRODUCT_NAME := apq8026_lw
+PRODUCT_DEVICE := apq8026_lw
 PRODUCT_BRAND := ANDROID
 
 # Audio configuration file
 PRODUCT_COPY_FILES += \
-    device/qcom/msm8226/synaptics_rmi4_i2c.kcm:system/usr/keychars/synaptics_rmi4_i2c.kcm \
-    device/qcom/msm8226/synaptics_rmi4_i2c.idc:system/usr/idc/synaptics_rmi4_i2c.idc \
-    device/qcom/msm8226/audio_policy.conf:system/etc/audio_policy.conf \
-    device/qcom/msm8226/audio_effects.conf:system/vendor/etc/audio_effects.conf \
-    device/qcom/msm8226/mixer_paths.xml:system/etc/mixer_paths.xml
-    device/device/qcom/msm8226/synaptics_rmi4_i2c.kl:system/usr/keylayout/synaptics_rmi4_i2c.kl
+    device/qcom/apq8026_lw/synaptics_rmi4_i2c.kcm:system/usr/keychars/synaptics_rmi4_i2c.kcm \
+    device/qcom/apq8026_lw/synaptics_rmi4_i2c.idc:system/usr/idc/synaptics_rmi4_i2c.idc \
+    device/qcom/apq8026_lw/audio_policy.conf:system/etc/audio_policy.conf \
+    device/qcom/apq8026_lw/audio_effects.conf:system/vendor/etc/audio_effects.conf \
+    device/qcom/apq8026_lw/mixer_paths.xml:system/etc/mixer_paths.xml
+    device/device/qcom/apq8026_lw/synaptics_rmi4_i2c.kl:system/usr/keylayout/synaptics_rmi4_i2c.kl
 
 # System tools
 PRODUCT_PACKAGES += \
@@ -47,9 +47,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += fstab.qcom
 #wlan driver
 PRODUCT_COPY_FILES += \
-    device/qcom/msm8226/WCNSS_qcom_cfg.ini:system/etc/wifi/WCNSS_qcom_cfg.ini \
-    device/qcom/msm8226/WCNSS_qcom_wlan_nv.bin:persist/WCNSS_qcom_wlan_nv.bin \
-    device/qcom/msm8226/WCNSS_qcom_wlan_nv.bin:$(TARGET_OUT)/system/vendor/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin
+    device/qcom/apq8026_lw/WCNSS_qcom_cfg.ini:system/etc/wifi/WCNSS_qcom_cfg.ini \
+    device/qcom/apq8026_lw/WCNSS_qcom_wlan_nv.bin:persist/WCNSS_qcom_wlan_nv.bin \
+    device/qcom/apq8026_lw/WCNSS_qcom_wlan_nv.bin:$(TARGET_OUT)/system/vendor/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin
 
 # Enable strict operation
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
@@ -59,7 +59,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     persist.sys.whitelist=/system/etc/whitelist_appops.xml
 
 PRODUCT_COPY_FILES += \
-    device/qcom/msm8226/whitelist_appops.xml:system/etc/whitelist_appops.xml
+    device/qcom/apq8026_lw/whitelist_appops.xml:system/etc/whitelist_appops.xml
 
 PRODUCT_PACKAGES += ClockworkExampleWatchFace
 
