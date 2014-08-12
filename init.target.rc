@@ -51,7 +51,6 @@ on post-fs-data
     mkdir /data/tombstones 0771 system system
     mkdir /tombstones/modem 0771 system system
     write /dev/wcnss_wlan 1
-    write /sys/power/wake_lock temp
 
 on boot
     insmod /system/lib/modules/adsprpc.ko
