@@ -62,7 +62,7 @@ PRODUCT_PACKAGES += ClockworkExampleWatchFace
 
 PRODUCT_PROPERTY_OVERRIDES += \
         ro.opengles.version=131072 \
-        ro.sf.lcd_density=240
+        ro.sf.lcd_density=213
 
 # screen density config, for framework
 PRODUCT_AAPT_CONFIG := small hdpi
