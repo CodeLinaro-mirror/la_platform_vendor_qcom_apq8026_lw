@@ -64,7 +64,7 @@ TARGET_USERIMAGES_USE_EXT4 := true
 BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_PERSISTIMAGE_FILE_SYSTEM_TYPE := ext4
 
-BOARD_KERNEL_CMDLINE := console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 androidboot.selinux=permissive
+BOARD_KERNEL_CMDLINE := console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37
 
 BOARD_EGL_CFG := device/qcom/$(TARGET_PRODUCT)/egl.cfg
 
@@ -97,10 +97,3 @@ TARGET_USES_DISPLAY_POSTPROC := false
 
 #Add support for firmare upgrade on 8026
 HAVE_SYNAPTICS_I2C_RMI4_FW_UPGRADE := true
-
-# Board specific SELinux policy variable definitions
-BOARD_SEPOLICY_DIRS := \
-       device/qcom/common/sepolicy
-
-BOARD_SEPOLICY_UNION := \
-       netd.te
