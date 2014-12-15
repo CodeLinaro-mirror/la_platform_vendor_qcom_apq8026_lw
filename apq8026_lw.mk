@@ -48,6 +48,9 @@ PRODUCT_COPY_FILES += \
     device/qcom/apq8026_lw/WCNSS_qcom_wlan_nv.bin:persist/WCNSS_qcom_wlan_nv.bin \
     device/qcom/apq8026_lw/WCNSS_qcom_wlan_nv.bin:$(TARGET_OUT)/system/vendor/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin
 
+#wcnss service
+PRODUCT_PACKAGES += wcnss_service
+
 # Enable strict operation
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     persist.sys.strict_op_enable=false

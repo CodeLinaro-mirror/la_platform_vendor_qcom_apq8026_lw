@@ -52,7 +52,6 @@ on fs
 on post-fs-data
     mkdir /data/tombstones 0771 system system
     mkdir /tombstones/modem 0771 system system
-    write /dev/wcnss_wlan 1
 
 on boot
     insmod /system/lib/modules/adsprpc.ko
@@ -130,6 +129,11 @@ service ppd /system/bin/mm-pp-daemon
     user system
     socket pps stream 0660 system system
     group system graphics
+
+service wcnss-service /system/bin/wcnss_service
+   class main
+   user system
+   group system wifi radio
 
 on property:init.svc.surfaceflinger=stopped
     stop ppd
