@@ -28,6 +28,10 @@ PRODUCT_COPY_FILES += \
     device/qcom/apq8026_lw/mixer_paths.xml:system/etc/mixer_paths.xml
     device/device/qcom/apq8026_lw/synaptics_rmi4_i2c.kl:system/usr/keylayout/synaptics_rmi4_i2c.kl
 
+PRODUCT_PACKAGES += \
+    wpa_supplicant_overlay.conf \
+    p2p_supplicant_overlay.conf
+
 # System tools
 PRODUCT_PACKAGES += \
     applypatch \
