@@ -97,3 +97,6 @@ TARGET_USES_DISPLAY_POSTPROC := false
 
 #Add support for firmare upgrade on 8026
 HAVE_SYNAPTICS_I2C_RMI4_FW_UPGRADE := true
+
+# Flag to differentiate WEAR builds
+TARGET_SUPPORTS_ANDROID_WEAR := true
