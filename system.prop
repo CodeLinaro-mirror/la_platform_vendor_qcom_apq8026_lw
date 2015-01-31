@@ -127,3 +127,9 @@ audio.offload.gapless.enabled=true
 
 #property to set minimum frequency as 787Mhz by default
 ro.min_freq=787000
+
+#enable QHeart sensor by default
+ro.qti.sensors.qheart=true
+
+#enable Wrist Tilt sensor by default
+ro.qti.sensors.wrist_tilt=true
