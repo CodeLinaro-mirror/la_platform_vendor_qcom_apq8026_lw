@@ -26,7 +26,9 @@ PRODUCT_COPY_FILES += \
     device/qcom/apq8026_lw/audio_policy.conf:system/etc/audio_policy.conf \
     device/qcom/apq8026_lw/audio_effects.conf:system/vendor/etc/audio_effects.conf \
     device/qcom/apq8026_lw/mixer_paths.xml:system/etc/mixer_paths.xml \
-    device/qcom/apq8026_lw/mixer_paths_wcd9330.xml:system/etc/mixer_paths_wcd9330.xml
+    device/qcom/apq8026_lw/mixer_paths_wcd9330.xml:system/etc/mixer_paths_wcd9330.xml \
+    device/qcom/apq8026_lw/sound_trigger_mixer_paths.xml:system/etc/sound_trigger_mixer_paths.xml \
+    device/qcom/apq8026_lw/sound_trigger_platform_info.xml:system/etc/sound_trigger_platform_info.xml
     device/device/qcom/apq8026_lw/synaptics_rmi4_i2c.kl:system/usr/keylayout/synaptics_rmi4_i2c.kl
 
 PRODUCT_PACKAGES += \
