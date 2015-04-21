@@ -137,7 +137,6 @@ ro.qti.sensors.wrist_tilt=true
 #disable unsupported sensors
 ro.qti.sdk.sensors.gestures=false
 ro.qti.sensors.pedometer=false
-ro.qti.sensors.step_detector=false
 ro.qti.sensors.pam=false
 ro.qti.sensors.scrn_ortn=false
 ro.qti.sensors.smd=false
