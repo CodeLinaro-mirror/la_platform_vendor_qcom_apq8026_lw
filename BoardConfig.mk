@@ -100,3 +100,8 @@ HAVE_SYNAPTICS_I2C_RMI4_FW_UPGRADE := true
 
 # Flag to differentiate WEAR builds
 TARGET_SUPPORTS_ANDROID_WEAR := true
+
+BOARD_HAVE_BLUETOOTH := true
+BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := \
+  device/google/clockwork/include/bluetooth \
+  device/qcom/common
