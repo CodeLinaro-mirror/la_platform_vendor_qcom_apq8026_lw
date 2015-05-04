@@ -18,6 +18,7 @@ $(call inherit-product-if-exists,vendor/google_clockwork/products/clockwork_serv
 PRODUCT_NAME := apq8026_lw
 PRODUCT_DEVICE := apq8026_lw
 PRODUCT_BRAND := ANDROID
+PRODUCT_MODEL := 8x26 LW
 
 # Audio configuration file
 PRODUCT_COPY_FILES += \
