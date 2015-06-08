@@ -37,6 +37,7 @@
     <ctrl name="max_ape_users" value="10" />
     <ctrl name="enable_failure_detection" value="false" />
     <ctrl name="enable_transition" value="false" />
+    <ctrl name="sw_mad" value="true" />
 
     <!-- vendor_uuid for a soundmodel. More than one vendor_uuid tags can be -->
     <!-- listed in sequence, the below vendor uuid is reserved for Qualcomm  -->
