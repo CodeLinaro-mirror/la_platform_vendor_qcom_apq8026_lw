@@ -70,6 +70,9 @@ on boot
     chmod 0600 /sys/class/rfkill/rfkill0/state
     chown bluetooth bluetooth /sys/class/rfkill/rfkill0/state
 
+    write /sys/bus/i2c/devices/5-0046/fw_update 1
+    write /sys/bus/i2c/devices/5-0046/cfg_update 1
+
 #Start the qcom-system-daemon service
 service qcomsysd /system/bin/qcom-system-daemon
     class main
